@@ -33,12 +33,12 @@ See [coacher/SKILL.md](coacher/SKILL.md) for the full skill definition.
 
 ```bash
 # via git clone
-git clone https://github.com/<GITHUB_USERNAME>/coacher.git ~/.claude/skills/coacher
+git clone https://github.com/ultrakidney/coacher.git ~/.claude/skills/coacher
 
 # via curl (just the SKILL.md, no git history)
 mkdir -p ~/.claude/skills/coacher
 curl -o ~/.claude/skills/coacher/SKILL.md \
-  https://raw.githubusercontent.com/<GITHUB_USERNAME>/coacher/main/coacher/SKILL.md
+  https://raw.githubusercontent.com/ultrakidney/coacher/main/coacher/SKILL.md
 ```
 
 **Project scope** (`.claude/skills/coacher` at the repo root) — available
@@ -46,12 +46,12 @@ only in that project:
 
 ```bash
 # via git clone
-git clone https://github.com/<GITHUB_USERNAME>/coacher.git .claude/skills/coacher
+git clone https://github.com/ultrakidney/coacher.git .claude/skills/coacher
 
 # via curl (just the SKILL.md, no git history)
 mkdir -p .claude/skills/coacher
 curl -o .claude/skills/coacher/SKILL.md \
-  https://raw.githubusercontent.com/<GITHUB_USERNAME>/coacher/main/coacher/SKILL.md
+  https://raw.githubusercontent.com/ultrakidney/coacher/main/coacher/SKILL.md
 ```
 
 ### claude.ai
@@ -61,9 +61,6 @@ Upload the skill directly from the Skills settings page, either:
 - the `coacher/SKILL.md` file on its own, or
 - a zip of the `coacher/` folder (`coacher/coacher` in this repo — the
   folder containing `SKILL.md`).
-
-> **Note:** Replace `<GITHUB_USERNAME>` above with your GitHub username
-> before pushing or sharing this repo.
 
 ## License
 
