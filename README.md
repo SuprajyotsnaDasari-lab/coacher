@@ -29,30 +29,26 @@ See [coacher/SKILL.md](coacher/SKILL.md) for the full skill definition.
 
 ### Claude Code
 
-**Personal scope** (`~/.claude/skills/coacher`) — available in every project:
+Run the one command for your OS. It installs `coacher` to your personal
+skills folder (`~/.claude/skills/coacher`), available in every project.
+
+**macOS / Linux:**
 
 ```bash
-# via git clone
-git clone https://github.com/SuprajyotsnaDasari-lab/coacher.git ~/.claude/skills/coacher
-
-# via curl (just the SKILL.md, no git history)
-mkdir -p ~/.claude/skills/coacher
-curl -o ~/.claude/skills/coacher/SKILL.md \
-  https://raw.githubusercontent.com/SuprajyotsnaDasari-lab/coacher/main/coacher/SKILL.md
+mkdir -p ~/.claude/skills/coacher && curl -fsSL -o ~/.claude/skills/coacher/SKILL.md https://raw.githubusercontent.com/SuprajyotsnaDasari-lab/coacher/main/coacher/SKILL.md
 ```
 
-**Project scope** (`.claude/skills/coacher` at the repo root) — available
-only in that project:
+**Windows (PowerShell):**
 
-```bash
-# via git clone
-git clone https://github.com/SuprajyotsnaDasari-lab/coacher.git .claude/skills/coacher
-
-# via curl (just the SKILL.md, no git history)
-mkdir -p .claude/skills/coacher
-curl -o .claude/skills/coacher/SKILL.md \
-  https://raw.githubusercontent.com/SuprajyotsnaDasari-lab/coacher/main/coacher/SKILL.md
+```powershell
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.claude\skills\coacher" | Out-Null; Invoke-WebRequest -Uri "https://raw.githubusercontent.com/SuprajyotsnaDasari-lab/coacher/main/coacher/SKILL.md" -OutFile "$env:USERPROFILE\.claude\skills\coacher\SKILL.md"
 ```
+
+Restart Claude Code and the skill activates automatically on coding requests.
+
+> Want it scoped to just one project instead? Run the same command with
+> `.claude/skills/coacher` (macOS/Linux) or `.claude\skills\coacher`
+> (Windows) in place of the personal-scope path.
 
 ### claude.ai
 
