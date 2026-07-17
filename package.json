@@ -1,0 +1,23 @@
+{
+  "name": "coacher-install",
+  "version": "1.0.0",
+  "description": "Installs the coacher Claude Skill (a coding-coach skill for Claude Code)",
+  "bin": {
+    "coacher-install": "./bin/install.js"
+  },
+  "files": [
+    "bin",
+    "coacher/SKILL.md"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SuprajyotsnaDasari-lab/coacher.git"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skill",
+    "coacher"
+  ]
+}

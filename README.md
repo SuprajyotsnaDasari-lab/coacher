@@ -29,26 +29,31 @@ See [coacher/SKILL.md](coacher/SKILL.md) for the full skill definition.
 
 ### Claude Code
 
-Run the one command for your OS. It installs `coacher` to your personal
-skills folder (`~/.claude/skills/coacher`), available in every project.
+**Any OS, if you have Node.js:**
 
-**macOS / Linux:**
+```bash
+npx coacher-install
+```
+
+Installs `coacher` to your personal skills folder (`~/.claude/skills/coacher`),
+available in every project. Add `--project` to install into `.claude/skills/coacher`
+in the current project instead.
+
+**No Node.js? Use the one-liner for your OS:**
+
+macOS / Linux:
 
 ```bash
 mkdir -p ~/.claude/skills/coacher && curl -fsSL -o ~/.claude/skills/coacher/SKILL.md https://raw.githubusercontent.com/SuprajyotsnaDasari-lab/coacher/main/coacher/SKILL.md
 ```
 
-**Windows (PowerShell):**
+Windows (PowerShell):
 
 ```powershell
 New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.claude\skills\coacher" | Out-Null; Invoke-WebRequest -Uri "https://raw.githubusercontent.com/SuprajyotsnaDasari-lab/coacher/main/coacher/SKILL.md" -OutFile "$env:USERPROFILE\.claude\skills\coacher\SKILL.md"
 ```
 
 Restart Claude Code and the skill activates automatically on coding requests.
-
-> Want it scoped to just one project instead? Run the same command with
-> `.claude/skills/coacher` (macOS/Linux) or `.claude\skills\coacher`
-> (Windows) in place of the personal-scope path.
 
 ### claude.ai
 
